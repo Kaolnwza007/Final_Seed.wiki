@@ -1,6 +1,24 @@
-ผมไม่ได้เข้าคลาดวันก่อนสุดท้ายเลยไม่แน่ใจให้ทำอะไร แต่เห็นเพื่อนๆทำ med lvl ละอธิบายงั้นก็คงใช่ละ
-1.ผมถนัดพวก web expo เลยไปเจอตัว challenge นี้มา
+ผมไม่ได้เข้าคลาสวันก่อนสุดท้ายเลยไม่แน่ใจให้ทำอะไร แต่เห็นเพื่อนๆทำ med lvl ละอธิบายงั้นก็คงใช่ละ
+1.ผมถนัดพวก web explo เลยไปเจอตัว challenge นี้มา
+<img width="991" height="544" alt="image" src="https://github.com/user-attachments/assets/d655a056-d7f2-465d-bd64-1978f47c59c0" />
+พอกดเข้ามาแล้วจะขึ้นหน้านี้มา 
+<img width="1920" height="952" alt="image" src="https://github.com/user-attachments/assets/827c50b5-2e99-43cd-a6c3-e883b0a2b5e9" />
+รู้ว่าใส่อะไรก็ผิดอยู่แล้ว เลยไปเปิด Dev tools ไปดูในส่วนของหลังบ้านหรือก็คือ JS 
+<img width="657" height="312" alt="image" src="https://github.com/user-attachments/assets/e8e8f527-d198-4a05-9bd2-f8612b9aeef2" />
+เห็นตัวอักษรแปลกๆ หลัง return เลยไปเปลี่ยนในฐาน 64 ดู
+<img width="985" height="549" alt="image" src="https://github.com/user-attachments/assets/7f6993b3-4aa4-400f-acac-bbc3276c3af3" />
+Decode มาได้ว่า "Admin" ในช่องของ username ตามด้วย ( คิดว่าเป็นช่องนี้เพราะว่ามันเขียน t.u หน่ะนะ )
+และก็ไปเจออีกตัวคือ passwords ( t.p )
+<img width="668" height="661" alt="image" src="https://github.com/user-attachments/assets/d59aaa28-d041-4c4a-8dea-0c8f34d2e6b7" />
+เอาไปแก้เหมือนกันก็จะได้ picoCTF{53rv3r_53rv3r_53rv3r_53rv3r_53rv3r} มา นำ2ตัวนี้มากรอกใส่ทั้งสองช่อง
 
-!<img width="991" height="544" alt="image" src="https://github.com/user-attachments/assets/d655a056-d7f2-465d-bd64-1978f47c59c0" />
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/53e7cc73-e79d-40d7-b5c7-56c2912fcf62" />
+
+ก็จะได้ธง มา แว้วววว! ! ! ! ( ดูง่ายไปมั้ยนะสำหรับ medium TT เพื่อนๆเก่งกันเกิน)
+
+
+
+
+
 
 
